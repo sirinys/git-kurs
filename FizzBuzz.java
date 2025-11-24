@@ -1,18 +1,16 @@
 public class FizzBuzz {
     public static void main(String[] args)
     {
-        fizzBuzz(9);
-        fizzBuzz(25);
-        fizzBuzz(15);
-        fizzBuzz(4);
+        fizzBuzz(9, "Testmessage");
+
     }
 
-    public static void fizzBuzz(int n)
+    public static void fizzBuzz(int n, String message)
     {
 
         // check if divisible by both 3 and 5.
         if (n % 3 == 0 && n % 5 == 0) {
-            System.out.println("FizzBuzz");
+            System.out.println("message");
         }
 
         // check if divisible by 3.
