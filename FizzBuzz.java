@@ -10,7 +10,7 @@ public class FizzBuzz {
 
         // check if divisible by both 3 and 5.
         if (n % 3 == 0 && n % 5 == 0) {
-            System.out.println("message");
+            System.out.println(message);
         }
 
         // check if divisible by 3.
